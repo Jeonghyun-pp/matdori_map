@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack 2>&1)",
+      "Read(//c/Users/pjhic/Projects/**)",
+      "Bash(npx create-next-app@latest matdori_map_temp --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Bash(cp -r /c/Users/pjhic/Projects/matdori_map_temp/* /c/Users/pjhic/Projects/matdori_map/ && cp /c/Users/pjhic/Projects/matdori_map_temp/.gitignore /c/Users/pjhic/Projects/matdori_map/ 2>/dev/null; cp -r /c/Users/pjhic/Projects/matdori_map_temp/.git /c/Users/pjhic/Projects/matdori_map/ 2>/dev/null; rm -rf /c/Users/pjhic/Projects/matdori_map_temp && ls /c/Users/pjhic/Projects/matdori_map/)",
+      "Bash(cp /c/Users/pjhic/Projects/matdori_map_temp/package.json /c/Users/pjhic/Projects/matdori_map/ && cp /c/Users/pjhic/Projects/matdori_map_temp/package-lock.json /c/Users/pjhic/Projects/matdori_map/ && cp /c/Users/pjhic/Projects/matdori_map_temp/postcss.config.mjs /c/Users/pjhic/Projects/matdori_map/ && cp /c/Users/pjhic/Projects/matdori_map_temp/tsconfig.json /c/Users/pjhic/Projects/matdori_map/ && cp -r /c/Users/pjhic/Projects/matdori_map_temp/src /c/Users/pjhic/Projects/matdori_map/ && cp -r /c/Users/pjhic/Projects/matdori_map_temp/public /c/Users/pjhic/Projects/matdori_map/ && cp /c/Users/pjhic/Projects/matdori_map_temp/.gitignore /c/Users/pjhic/Projects/matdori_map/ && rm -rf /c/Users/pjhic/Projects/matdori_map_temp)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest init -d 2>&1)"
+    ]
+  }
+}
