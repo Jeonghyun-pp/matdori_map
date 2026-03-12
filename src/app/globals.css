@@ -45,75 +45,84 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* 맛도리원정대 커스텀 색상 */
+  --color-warm-50: #FFF0EB;
+  --color-warm-100: #FFD4C4;
+  --color-warm-200: #FFB89D;
+  --color-warm-300: #FF9B76;
+  --color-warm-400: #E85D3A;
+  --color-warm-500: #C44B2F;
+  --color-warm-600: #A03D27;
+
+  --color-gold-50: #FFF9E6;
+  --color-gold-100: #FFF0BF;
+  --color-gold-200: #FFE699;
+  --color-gold-300: #FFDA66;
+  --color-gold-400: #FFC940;
+  --color-gold-500: #F5A623;
+  --color-gold-600: #D4901A;
+
+  --color-olive-50: #F0F5E8;
+  --color-olive-100: #D9E8C4;
+  --color-olive-200: #C2DB9F;
+  --color-olive-300: #A8CC76;
+  --color-olive-400: #7A9E4F;
+  --color-olive-500: #5B7A3D;
+  --color-olive-600: #4A6533;
+
+  --color-brown-50: #FAF6F2;
+  --color-brown-100: #F5EDE0;
+  --color-brown-200: #E8D5C0;
+  --color-brown-300: #D4B896;
+  --color-brown-400: #B8946A;
+  --color-brown-500: #8B5E3C;
+  --color-brown-600: #6B5344;
+  --color-brown-700: #5A4438;
+  --color-brown-800: #3D2B1F;
+
+  --color-cream-50: #FFFDF7;
+  --color-cream-100: #FFF8E7;
+  --color-cream-200: #FDF2D0;
+  --color-cream-300: #F9E8B8;
+
+  --color-sky-400: #7EC8E3;
+  --color-sky-500: #5BA4D9;
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.809 0.105 251.813);
-  --chart-2: oklch(0.623 0.214 259.815);
-  --chart-3: oklch(0.546 0.245 262.881);
-  --chart-4: oklch(0.488 0.243 264.376);
-  --chart-5: oklch(0.424 0.199 265.638);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.809 0.105 251.813);
-  --chart-2: oklch(0.623 0.214 259.815);
-  --chart-3: oklch(0.546 0.245 262.881);
-  --chart-4: oklch(0.488 0.243 264.376);
-  --chart-5: oklch(0.424 0.199 265.638);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --background: #FFFDF7;
+  --foreground: #3D2B1F;
+  --card: #FFFFFF;
+  --card-foreground: #3D2B1F;
+  --popover: #FFFFFF;
+  --popover-foreground: #3D2B1F;
+  --primary: #E85D3A;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F5EDE0;
+  --secondary-foreground: #3D2B1F;
+  --muted: #FAF6F2;
+  --muted-foreground: #6B5344;
+  --accent: #5B7A3D;
+  --accent-foreground: #FFFFFF;
+  --destructive: #DC2626;
+  --border: #E8D5C0;
+  --input: #E8D5C0;
+  --ring: #E85D3A;
+  --chart-1: #E85D3A;
+  --chart-2: #5B7A3D;
+  --chart-3: #F5A623;
+  --chart-4: #5BA4D9;
+  --chart-5: #8B5E3C;
+  --radius: 0.75rem;
+  --sidebar: #FAF6F2;
+  --sidebar-foreground: #3D2B1F;
+  --sidebar-primary: #E85D3A;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F5EDE0;
+  --sidebar-accent-foreground: #3D2B1F;
+  --sidebar-border: #E8D5C0;
+  --sidebar-ring: #E85D3A;
 }
 
 @layer base {
@@ -126,4 +135,25 @@
   html {
     @apply font-sans;
   }
+}
+
+/* 카카오맵 커스텀 스타일 */
+.kakao-map-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* 커스텀 스크롤바 */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #FAF6F2;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #D4B896;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #B8946A;
 }
