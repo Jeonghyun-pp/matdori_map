@@ -10,7 +10,16 @@
       "Bash(npx shadcn@latest init -d 2>&1)",
       "Bash(npx shadcn@latest add card input badge dialog select textarea avatar dropdown-menu tabs label separator sheet -y 2>&1)",
       "Bash(npx next:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git remote:*)",
+      "Bash(npm run:*)",
+      "Bash(find /c/Users/pjhic/Projects/matdori_map -maxdepth 2 -type f \\\\\\( -name \".env*\" -o -name \"next.config.*\" \\\\\\) 2>/dev/null | head -20)",
+      "Bash(curl -s https://dapi.kakao.com/v2/maps/sdk.js?appkey=test 2>&1 | head -20)",
+      "Bash(npx tsc:*)",
+      "Bash(curl -s -X POST \"https://irwblstrlcxkxodupjtg.supabase.co/auth/v1/signup\" \\\\\n  -H \"apikey: sb_publishable_SfVYwPW4IVodk0PDj2ttTA_tgCpLdDd\" \\\\\n  -H \"Content-Type: application/json\" \\\\\n  -d '{\"email\":\"pjh_0331@naver.com\",\"password\":\"pjh_03315331\",\"data\":{\"display_name\":\"관리자\"}}')",
+      "Bash(taskkill //F //IM node.exe 2>/dev/null; sleep 2; npm run dev)",
+      "Bash(taskkill //F //IM node.exe 2>/dev/null; sleep 1; rm -rf C:/Users/pjhic/Projects/matdori_map/.next 2>/dev/null; echo \"cleaned\")"
     ]
   }
 }

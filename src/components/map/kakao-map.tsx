@@ -54,6 +54,7 @@ interface KakaoPlaces {
 
 interface KakaoGeocoder {
   addressSearch: (address: string, callback: (result: GeocoderResult[], status: string) => void) => void;
+  coord2Address: (lng: number, lat: number, callback: (result: Array<{ address: { address_name: string }; road_address: { address_name: string } | null }>, status: string) => void) => void;
 }
 
 export interface PlaceResult {
@@ -90,6 +91,7 @@ interface KakaoMapProps {
   onMarkerClick?: (id: string) => void;
   draggableMarker?: boolean;
   onDragEnd?: (lat: number, lng: number) => void;
+  onMapClick?: (lat: number, lng: number) => void;
   className?: string;
 }
 
@@ -100,6 +102,7 @@ export function KakaoMap({
   onMarkerClick,
   draggableMarker = false,
   onDragEnd,
+  onMapClick,
   className = 'w-full h-full min-h-[400px]',
 }: KakaoMapProps) {
   const mapRef = useRef<HTMLDivElement>(null);
@@ -120,6 +123,13 @@ export function KakaoMap({
           level,
         });
         setMap(kakaoMap);
+
+        if (onMapClick) {
+          window.kakao.maps.event.addListener(kakaoMap, 'click', (...args: unknown[]) => {
+            const mouseEvent = args[0] as { latLng: KakaoLatLng };
+            onMapClick(mouseEvent.latLng.getLat(), mouseEvent.latLng.getLng());
+          });
+        }
       });
     };
 
